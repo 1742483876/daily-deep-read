@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796481223,
+ "updated": 1796481711,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3051,6 +3051,12 @@
    "intro_zh": "",
    "src": "gtx",
    "t": 1796448580
+  },
+  "n86ac50c6dc": {
+   "title_zh": "Arini 对冲基金 11 月下跌后损失扩大至 35%",
+   "intro_zh": "据一位知情人士透露，Arini Capital Management 的主要对冲基金 11 月份继续亏损，全年跌幅达到 35%。",
+   "src": "gtx",
+   "t": 1796480064
   }
  }
 }
