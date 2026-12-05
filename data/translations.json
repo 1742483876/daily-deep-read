@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796450050,
+ "updated": 1796451547,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2475,6 +2475,12 @@
    "intro_zh": "HN 203 分 · 119 条讨论",
    "src": "gtx",
    "t": 1796407971
+  },
+  "p0b555ef6ff": {
+   "title_zh": "如何使用 P-256、ED25519 和 Curve25519 查找和升级 SSH 和 PGP 密钥",
+   "intro_zh": "HN 210 分 · 82 条讨论",
+   "src": "gtx",
+   "t": 1796423331
   }
  }
 }
