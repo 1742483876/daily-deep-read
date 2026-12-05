@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796486369,
+ "updated": 1796486833,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3195,6 +3195,18 @@
   "n8c9ba77633": {
    "src": "skip",
    "t": 1796484829
+  },
+  "neb58788d3f": {
+   "title_zh": "为什么不断增长的人工智能采用引发了关于隐私的警报",
+   "intro_zh": "经过一场法庭斗争，Alphabet Inc. 旗下的谷歌于 11 月获得批准，支付 1000 万美元购买破产的 Spirit Airlines 的大量内部数据，包括员工电子邮件、Microsoft Teams 聊天记录和日历，这家科技巨头计划利用这些数据来开发……",
+   "src": "gtx",
+   "t": 1796486400
+  },
+  "n093ea95fa5": {
+   "title_zh": "OpenSSH：“将生成的默认密钥类型切换为 ECDSA NISTP384”",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796475067
   }
  }
 }
