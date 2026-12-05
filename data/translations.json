@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796466997,
+ "updated": 1796467905,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2709,6 +2709,20 @@
    "intro_zh": "HN 200 分 · 123 条讨论",
    "src": "mymemory",
    "t": 1796435773
+  },
+  "n2d1d496c76": {
+   "title_zh": "南非的普雷托里尤斯成为最年轻的 టెస్ޓ、T20 和 ODI 三项赛事百球得分者",
+   "intro_zh": "南非的Lhuan-dre Pretorious在20岁时打破纪录，在所有板球比赛中都取得了百年得分。",
+   "src": "mymemory",
+   "t": 1796467450
+  },
+  "n353389c2a3": {
+   "src": "skip",
+   "t": 1796467341
+  },
+  "naf2cd65bd8": {
+   "src": "skip",
+   "t": 1796467159
   }
  }
 }
