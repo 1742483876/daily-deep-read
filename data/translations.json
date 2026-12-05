@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796482197,
+ "updated": 1796482635,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3075,6 +3075,12 @@
    "intro_zh": "",
    "src": "gtx",
    "t": 1796435321
+  },
+  "n34e11a79a3": {
+   "title_zh": "我的二手 5G 路由器带有以我命名的 Tailscale 后门",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796467398
   }
  }
 }
