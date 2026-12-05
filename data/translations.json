@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796502400,
+ "updated": 1796502462,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3469,6 +3469,12 @@
   "n715690312b": {
    "src": "skip",
    "t": 1796393965
+  },
+  "pea01d4aedb": {
+   "title_zh": "Mistral Vibe：大量代码库的编码代理",
+   "intro_zh": "HN 201 分 · 65 条讨论",
+   "src": "gtx",
+   "t": 1796485116
   }
  }
 }
