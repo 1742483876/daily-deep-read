@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796441335,
+ "updated": 1796441783,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2295,6 +2295,18 @@
    "intro_zh": "俾路支省首席部长表示，巴基斯坦安全部队释放人质的行动正在进行中。",
    "src": "gtx",
    "t": 1796440228
+  },
+  "n0b555ef6ff": {
+   "title_zh": "如何使用 P-256、ED25519 和 Curve25519 查找和升级 SSH 和 PGP 密钥",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796423331
+  },
+  "n1f9067faa0": {
+   "title_zh": "衡量模型能力以适应前沿发展",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796412755
   }
  }
 }
