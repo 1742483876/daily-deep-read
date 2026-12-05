@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796476444,
+ "updated": 1796476892,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2921,6 +2921,12 @@
    "intro_zh": "",
    "src": "gtx",
    "t": 1796446369
+  },
+  "n44d9fb7c70": {
+   "title_zh": "Skydance 任命了新的联合首席执行官有人称他为终结者。",
+   "intro_zh": "当大卫·埃里森（David Ellison）需要有人来清理他混乱的合并时，他向伊农·克瑞兹（Ynon Kreiz）寻求帮助，这位以削减成本着称的严肃高管。",
+   "src": "gtx",
+   "t": 1796476429
   }
  }
 }
