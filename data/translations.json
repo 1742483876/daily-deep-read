@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796475057,
+ "updated": 1796475500,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2861,6 +2861,22 @@
   "nf52fbdd90e": {
    "src": "skip",
    "t": 1796473891
+  },
+  "ne2a512ebfc": {
+   "src": "skip",
+   "t": 1796474670
+  },
+  "pc493d34173": {
+   "title_zh": "注意力成本 10 万美元",
+   "intro_zh": "HN 250 分 · 107 条讨论",
+   "src": "gtx",
+   "t": 1796467313
+  },
+  "ncb3b2e11cf": {
+   "title_zh": "加州要求企业为客户提供人力支持",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796457658
   }
  }
 }
