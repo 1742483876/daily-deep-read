@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796494133,
+ "updated": 1796494591,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3308,9 +3308,10 @@
    "rt": 1796494058
   },
   "n90e6908fe0": {
-   "src": "pending",
-   "t": 1796492302,
-   "rt": 1796493124
+   "title_zh": "Anthropic和OpenAI承诺加快加密转型以应对网络风险",
+   "intro_zh": "Anthropic PBC和OpenAI周六表示，针对当前互联网安全标准中新发现的漏洞，他们将加快系统向后量子密码学标准的迁移，争取在2027年上半年结束前完成。",
+   "src": "mymemory",
+   "t": 1796492302
   },
   "p870ba9272c": {
    "title_zh": "OpenAI和Anthropic关于密码学最新进展的联合声明",
