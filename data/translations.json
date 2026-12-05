@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796473601,
+ "updated": 1796474118,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2153,12 +2153,6 @@
    "intro_zh": "LLM 如何表示代币头寸背后的方法",
    "src": "gtx",
    "t": 1794744637
-  },
-  "p72ec75cc54": {
-   "title_zh": "没有 Jensen 的开源人工智能",
-   "intro_zh": "斩首。是时候重建了。",
-   "src": "gtx",
-   "t": 1794658995
   },
   "n5333282258": {
    "src": "skip",
