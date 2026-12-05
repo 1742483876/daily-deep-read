@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796479794,
+ "updated": 1796479872,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3021,6 +3021,12 @@
   "n1027548537": {
    "src": "skip",
    "t": 1796478873
+  },
+  "pcb3b2e11cf": {
+   "title_zh": "加州要求企业为客户提供人力支持",
+   "intro_zh": "HN 221 分 · 136 条讨论",
+   "src": "gtx",
+   "t": 1796457658
   }
  }
 }
