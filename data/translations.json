@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796497468,
+ "updated": 1796497922,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3357,6 +3357,18 @@
   "nc075def5af": {
    "src": "skip",
    "t": 1796496901
+  },
+  "n7d43b0eb39": {
+   "title_zh": "圣路易斯两间仓库发生大火",
+   "intro_zh": "圣路易斯近北河滨地区一座废弃的五层砖砌仓库发生大火。",
+   "src": "gtx",
+   "t": 1796497572
+  },
+  "n5edac9b3e0": {
+   "title_zh": "为什么不用 Rust 重写 ESLint？",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796476795
   }
  }
 }
