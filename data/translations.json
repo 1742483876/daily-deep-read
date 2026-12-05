@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796475983,
+ "updated": 1796476444,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2899,6 +2899,28 @@
   "n30cd7d7826": {
    "src": "skip",
    "t": 1796475014
+  },
+  "n6bc3e32acd": {
+   "title_zh": "IBM 前首席执行官：英伟达应该“迎难而上”",
+   "intro_zh": "IBM 前首席执行官 Sam Palmisano 和 Class V Group 的 Lise Buyer 讨论了 Nvidia 的公司治理出了什么问题，为什么董事会应该制定继任计划，以及这对 Anthropic 和 OpenAI 等人工智能公司意味着什么。 （来源：彭博社）",
+   "src": "gtx",
+   "t": 1796475782
+  },
+  "n11e9640ed7": {
+   "title_zh": "纸牌正在享受时光",
+   "intro_zh": "在我沉浸在有史以来最真实的虚拟世界的同时，我也花了很多时间玩一个更简单的游戏：简陋的老式纸牌游戏。纸牌游戏无处不在，这使得它以任何形式都很熟悉，但也适合......",
+   "src": "gtx",
+   "t": 1796475600
+  },
+  "neb4e754303": {
+   "src": "skip",
+   "t": 1796475600
+  },
+  "n58590e3757": {
+   "title_zh": "BetterSPICE 是一款免费的开源 SPICE 电路模拟器",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796446369
   }
  }
 }
