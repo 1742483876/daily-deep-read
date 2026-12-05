@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796485493,
+ "updated": 1796485930,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3157,6 +3157,22 @@
    "intro_zh": "HN 207 分 · 124 条讨论",
    "src": "gtx",
    "t": 1796432570
+  },
+  "n30f298dd83": {
+   "title_zh": "坦伯利的 Soffer 表示迈阿密巴塞尔艺术展帮助改变了城市",
+   "intro_zh": "Turnberry Associates 首席执行官杰基·索弗 (Jackie Soffer) 在迈阿密的 New Voices 节目中接受了彭博社的丽莎·阿布拉莫维奇 (Lisa Abramowicz) 采访，谈论了她如何将艺术和文化融入她的房地产开发项目和 Aventura 购物中心。 （来源：彭博社）",
+   "src": "gtx",
+   "t": 1796485115
+  },
+  "ndf34561283": {
+   "title_zh": "英伟达推迟 10 季度报告，调查前销售主管与客户的关系……",
+   "intro_zh": "英伟达在一份文件中表示，它将无法按时向美国证券交易委员会提交季度收益报表。",
+   "src": "gtx",
+   "t": 1796429370
+  },
+  "n0735de99d0": {
+   "src": "skip",
+   "t": 1796424558
   }
  }
 }
