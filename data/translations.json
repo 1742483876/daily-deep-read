@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796494058,
+ "updated": 1796494133,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3293,11 +3293,6 @@
    "t": 1796486400,
    "rt": 1796494058
   },
-  "p1d09485af3": {
-   "src": "pending",
-   "t": 1794837675,
-   "rt": 1796494058
-  },
   "nb51ec6013e": {
    "src": "skip",
    "t": 1796490937
@@ -3316,6 +3311,12 @@
    "src": "pending",
    "t": 1796492302,
    "rt": 1796493124
+  },
+  "p870ba9272c": {
+   "title_zh": "OpenAI和Anthropic关于密码学最新进展的联合声明",
+   "intro_zh": "OpenAI 和 Anthropic 报告了某些在线加密技术的弱点，并支持更快地采用不受影响的 NIST 后量子标准。",
+   "src": "mymemory",
+   "t": 1796461200
   }
  }
 }
