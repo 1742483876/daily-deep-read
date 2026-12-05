@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796480762,
+ "updated": 1796481223,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3039,6 +3039,18 @@
   "n48a701c202": {
    "src": "skip",
    "t": 1796479229
+  },
+  "n635892d3a6": {
+   "title_zh": "NSA、NIST 和后量子密码学",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796452176
+  },
+  "n6eec1d0c49": {
+   "title_zh": "徒手",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796448580
   }
  }
 }
