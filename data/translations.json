@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796449604,
+ "updated": 1796450050,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2469,6 +2469,12 @@
   "n75be9fa080": {
    "src": "skip",
    "t": 1796448535
+  },
+  "pcc32695e81": {
+   "title_zh": "我们的下一章：雷鸟技术公司",
+   "intro_zh": "HN 203 分 · 119 条讨论",
+   "src": "gtx",
+   "t": 1796407971
   }
  }
 }
