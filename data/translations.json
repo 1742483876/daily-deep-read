@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796503374,
+ "updated": 1796503876,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3493,6 +3493,10 @@
   "nf26aaf1215": {
    "src": "skip",
    "t": 1796502144
+  },
+  "n7d6a0152fd": {
+   "src": "skip",
+   "t": 1796502862
   }
  }
 }
