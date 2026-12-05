@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796463581,
+ "updated": 1796465001,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2647,6 +2647,12 @@
    "intro_zh": "据报道，俾路支省雷科迪克采矿项目的人质中有澳大利亚人和南非人。",
    "src": "gtx",
    "t": 1796458236
+  },
+  "nee1771a275": {
+   "title_zh": "Google Play Integrity 禁止替代操作系统",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796453059
   }
  }
 }
