@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796500182,
+ "updated": 1796501077,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3399,6 +3399,12 @@
   "ne0ca555aec": {
    "src": "skip",
    "t": 1796499910
+  },
+  "ne4bb458780": {
+   "title_zh": "OpenAI 和 Anthropic 发现互联网密码学的“弱点”",
+   "intro_zh": "OpenAI 和 Anthropic 发布了一份联合声明，称他们已经分别发现了构成互联网安全基础的密码学的弱点。这些缺陷已融入到我们当前密码系统的数学中。这些公司表示他们立即……",
+   "src": "gtx",
+   "t": 1796500172
   }
  }
 }
