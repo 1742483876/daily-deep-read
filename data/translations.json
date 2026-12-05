@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796467905,
+ "updated": 1796468483,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2692,27 +2692,9 @@
    "src": "gtx",
    "t": 1796402033
   },
-  "ndf07fdd13b": {
-   "title_zh": "菲律宾央行表示可能进一步上调基准利率",
-   "intro_zh": "菲律宾央行行长Eli Remolona表示，货币当局可能会在本月晚些时候的会议上进一步上调关键利率，但上调幅度将取决于他们对近期数据的看法。",
-   "src": "mymemory",
-   "t": 1796463902
-  },
-  "pee1771a275": {
-   "title_zh": "Google Play Integrity 封锁了替代操作系统",
-   "intro_zh": "HN 215 分 · 57 条讨论",
-   "src": "mymemory",
-   "t": 1796453059
-  },
-  "pc91dc5f7da": {
-   "title_zh": "OpenAI：光滑四维庞加莱猜想被证伪 [pdf]",
-   "intro_zh": "HN 200 分 · 123 条讨论",
-   "src": "mymemory",
-   "t": 1796435773
-  },
   "n2d1d496c76": {
    "title_zh": "南非的普雷托里尤斯成为最年轻的 టెస్ޓ、T20 和 ODI 三项赛事百球得分者",
-   "intro_zh": "南非的Lhuan-dre Pretorious在20岁时打破纪录，在所有板球比赛中都取得了百年得分。",
+   "intro_zh": "南非的Lhuan-dre Pretorious在20岁时打破纪录，在所有板球形式中都取得了百年得分。",
    "src": "mymemory",
    "t": 1796467450
   },
@@ -2723,6 +2705,24 @@
   "naf2cd65bd8": {
    "src": "skip",
    "t": 1796467159
+  },
+  "ndf07fdd13b": {
+   "title_zh": "菲律宾央行表示可能进一步上调基准利率",
+   "intro_zh": "菲律宾央行行长Eli Remolona表示，货币当局可能会在本月晚些时候的会议上进一步上调基准利率，但上调幅度将取决于他们对近期数据的看法。",
+   "src": "mymemory",
+   "t": 1796463902
+  },
+  "pee1771a275": {
+   "title_zh": "Google Play Integrity 封锁了替代操作系统",
+   "intro_zh": "HN 247 分 · 75 条讨论",
+   "src": "mymemory",
+   "t": 1796453059
+  },
+  "pc91dc5f7da": {
+   "title_zh": "OpenAI：平滑四维庞加莱猜想被证伪 [pdf]",
+   "intro_zh": "HN 203 分 · 125 条讨论",
+   "src": "mymemory",
+   "t": 1796435773
   }
  }
 }
