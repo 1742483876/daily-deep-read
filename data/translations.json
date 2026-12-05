@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796489419,
+ "updated": 1796489892,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3257,6 +3257,12 @@
    "intro_zh": "ICE 官员开枪射击德克萨斯州男子并造成重伤",
    "src": "gtx",
    "t": 1796487721
+  },
+  "p58590e3757": {
+   "title_zh": "BetterSPICE 是一款免费的开源 SPICE 电路模拟器",
+   "intro_zh": "HN 201 分 · 71 条讨论",
+   "src": "gtx",
+   "t": 1796446369
   }
  }
 }
