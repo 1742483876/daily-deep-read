@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796476946,
+ "updated": 1796477406,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2931,6 +2931,22 @@
   "n38a61cdbf4": {
    "src": "skip",
    "t": 1796476527
+  },
+  "nc0da70822d": {
+   "src": "skip",
+   "t": 1796477011
+  },
+  "n7ce732bca1": {
+   "title_zh": "当我为 Git 和 SSH 启用 PQC 时出现了什么问题",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796445293
+  },
+  "n383d7d5ff3": {
+   "title_zh": "由于 OpenAI 增长的担忧，人工智能股票下跌。另外，Salesforce 上的最新信息",
+   "intro_zh": "每个工作日，投资俱乐部都会发布最后冲刺；及时发布可操作的下午更新，正好赶上交易的最后一个小时。",
+   "src": "gtx",
+   "t": 1796413761
   }
  }
 }
