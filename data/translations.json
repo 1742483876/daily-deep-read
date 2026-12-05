@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796471246,
+ "updated": 1796471299,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -2783,6 +2783,12 @@
   "nb1a739578f": {
    "src": "skip",
    "t": 1796470170
+  },
+  "n6d8e0ed4ab": {
+   "title_zh": "让我成为百万法官：人工智能在现实世界中建立公司的基准",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796432570
   }
  }
 }
