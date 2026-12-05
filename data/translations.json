@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796495576,
+ "updated": 1796496898,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3291,9 +3291,10 @@
    "t": 1796489471
   },
   "nf816f6c18f": {
-   "src": "pending",
-   "t": 1796486400,
-   "rt": 1796494058
+   "title_zh": "Telepathic Instruments 联合创始人 Charl Laubscher 对有多少人感到“恶心”……",
+   "intro_zh": "查尔·劳布舍尔 (Charl Laubscher) 的知名度不如驯服黑斑羚 (Tame Impala) 的凯文·帕克 (Kevin Parker)。但如果没有他，兰花合成器的病毒式轰动就不会存在。十四年前，Laubscher 创立了 Love and Money 设计公司，这最终使他成为……",
+   "src": "gtx",
+   "t": 1796486400
   },
   "nb51ec6013e": {
    "src": "skip",
@@ -3334,6 +3335,18 @@
    "intro_zh": "当市场收盘时，消息并没有停止。主持人大卫·古拉 (David Gura)、克里斯蒂娜·鲁菲尼 (Christina Ruffini) 和丽莎·马特奥 (Lisa Mateo) 为周末最大的头条新闻“来自纽约的直播”带来了清晰、背景和幽默。前美国驻欧盟大使戈登·索尔德兰、前美国大使也加入了……",
    "src": "gtx",
    "t": 1796491411
+  },
+  "n3a1adfac57": {
+   "title_zh": "YouTube 表示将取消订阅付费中的“全人工智能”曲目",
+   "intro_zh": "YouTube 没有删除或完全取消人工智能生成的音乐。",
+   "src": "gtx",
+   "t": 1796496663
+  },
+  "n579ad1099b": {
+   "title_zh": "动画猫为您生成密码的网站",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1796478589
   }
  }
 }
