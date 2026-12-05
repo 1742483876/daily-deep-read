@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796487723,
+ "updated": 1796488526,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n4a5f51e6e4": {
@@ -3219,6 +3219,30 @@
    "intro_zh": "即使你不使用人工智能，Pebble 的 Index 01 也可以很好地做笔记和提醒。",
    "src": "gtx",
    "t": 1796487300
+  },
+  "n3b9e8205d5": {
+   "title_zh": "尖！彭博社针对冒险者的每周新闻测验",
+   "intro_zh": "Pointed 为新闻测验形式提供了策略性的转变，不仅测试玩家对新闻的了解，还测试他们对答案的信心。与 Bloomberg 的 Lisa Mateo、Christina Ruffini 和 Tim Stenovec 一起玩游戏，并查看适合您的测验……",
+   "src": "gtx",
+   "t": 1796488015
+  },
+  "nb3fd71d0c2": {
+   "title_zh": "顺便说一句：您可能错过的头条新闻",
+   "intro_zh": "您家庭住宅墙壁上的广告空间、与朋友共同拥有一个房屋以及关系中的位置跟踪：加入 Lisa Mateo、Christina Ruffini 和 Tim Stenovec 的行列，了解您可能错过但必须查看的头条新闻。 （来源：彭博社）",
+   "src": "gtx",
+   "t": 1796487797
+  },
+  "p093ea95fa5": {
+   "title_zh": "OpenSSH：“将生成的默认密钥类型切换为 ECDSA NISTP384”",
+   "intro_zh": "HN 202 分 · 87 条讨论",
+   "src": "gtx",
+   "t": 1796475067
+  },
+  "p6eec1d0c49": {
+   "title_zh": "徒手",
+   "intro_zh": "HN 208 分 · 99 条讨论",
+   "src": "gtx",
+   "t": 1796448580
   }
  }
 }
