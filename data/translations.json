@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797064189,
+ "updated": 1797064348,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1618,6 +1618,12 @@
    "intro_zh": "",
    "src": "gtx",
    "t": 1797029160
+  },
+  "p03d19f4cdf": {
+   "title_zh": "导入AI 482：华为内核基准测试；机载无人机检测；以及国家实验室的人工智能科学基准",
+   "intro_zh": "科学方法会出现吗？",
+   "src": "gtx",
+   "t": 1795443077
   }
  }
 }
