@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797073006,
+ "updated": 1797073478,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1758,6 +1758,12 @@
    "intro_zh": "HN 201 分 · 52 条讨论",
    "src": "gtx",
    "t": 1797024204
+  },
+  "nb0bbc69765": {
+   "title_zh": "人类有权利。机器不",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1797061611
   }
  }
 }
