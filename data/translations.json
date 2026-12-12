@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797048836,
+ "updated": 1797049354,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1374,6 +1374,16 @@
   "n85dfb92e94": {
    "src": "skip",
    "t": 1797041811
+  },
+  "n1639bdfeb6": {
+   "src": "skip",
+   "t": 1797048340
+  },
+  "ne396697d34": {
+   "title_zh": "向HN提问：有哪些学习人工智能的技术书籍？",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1797004635
   }
  }
 }
