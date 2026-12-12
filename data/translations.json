@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797061288,
+ "updated": 1797061366,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1570,6 +1570,12 @@
   "n05d1f5ccbc": {
    "src": "skip",
    "t": 1797060113
+  },
+  "p320a41a2e6": {
+   "title_zh": "大规模进化策略：法学硕士微调超越强化学习",
+   "intro_zh": "HN 200 分 · 39 条讨论",
+   "src": "gtx",
+   "t": 1797009176
   }
  }
 }
