@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797067287,
+ "updated": 1797068216,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1672,6 +1672,14 @@
    "intro_zh": "《101 East》探索了印度蓬勃发展的喜剧场景，其中的幽默有时并不好笑。",
    "src": "gtx",
    "t": 1797065483
+  },
+  "nc032bb7315": {
+   "src": "skip",
+   "t": 1797067138
+  },
+  "nea6fcf44ba": {
+   "src": "skip",
+   "t": 1797066811
   }
  }
 }
