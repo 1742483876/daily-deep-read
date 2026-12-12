@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797058325,
+ "updated": 1797058410,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1504,6 +1504,12 @@
   "n355037c94c": {
    "src": "skip",
    "t": 1797055201
+  },
+  "pffe9587fa5": {
+   "title_zh": "Show HN：我为孩子们打造了一台复古游戏机",
+   "intro_zh": "HN 201 分 · 48 条讨论",
+   "src": "mymemory",
+   "t": 1796911473
   }
  }
 }
