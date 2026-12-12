@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797081825,
+ "updated": 1797082797,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1984,6 +1984,18 @@
    "intro_zh": "科学方法会出现吗？",
    "src": "gtx",
    "t": 1795443077
+  },
+  "nc7afe8c186": {
+   "title_zh": "2027 年有望脱颖而出的公司",
+   "intro_zh": "彭博资讯全球首席内容官 Tim Craighead 与《彭博本周末》主持人 David Gura 和 Lisa Mateo 一起讨论 2027 年值得关注的 50 家公司，以及人工智能的采用、竞争和不断变化的消费者需求如何塑造他们的财务……",
+   "src": "gtx",
+   "t": 1797082241
+  },
+  "n2c5d3fdab2": {
+   "title_zh": "TensorFlow 2.22 中的新增功能",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1797031567
   }
  }
 }
