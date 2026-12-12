@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797062294,
+ "updated": 1797062807,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1592,6 +1592,20 @@
    "intro_zh": "",
    "src": "gtx",
    "t": 1797002795
+  },
+  "n090baccc3f": {
+   "src": "skip",
+   "t": 1797061641
+  },
+  "n50ac87ea97": {
+   "src": "skip",
+   "t": 1797042418
+  },
+  "pcee1e3dbfd": {
+   "title_zh": "唐·麦克莱恩去世",
+   "intro_zh": "HN 264 分 · 168 条讨论",
+   "src": "gtx",
+   "t": 1796982148
   }
  }
 }
