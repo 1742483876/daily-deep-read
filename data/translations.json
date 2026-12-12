@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797056453,
+ "updated": 1797056934,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1484,6 +1484,12 @@
    "intro_zh": "这位艺术家兼活动家讲述了首都的口述历史",
    "src": "mymemory",
    "t": 1797051608
+  },
+  "p13d7a4bf85": {
+   "title_zh": "Lean很酷，但您听说过Dafny吗？",
+   "intro_zh": "HN 200 分 · 59 条讨论",
+   "src": "mymemory",
+   "t": 1797010952
   }
  }
 }
