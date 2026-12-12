@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797044809,
+ "updated": 1797045750,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1330,6 +1330,16 @@
    "intro_zh": "距离圣诞节不到两周，Woolworths Group Ltd. 在澳大利亚各地的一些商店面临杂货供应短缺的问题，因为上周的网络攻击扰乱了运营。",
    "src": "gtx",
    "t": 1797043478
+  },
+  "nd17c3e5238": {
+   "src": "skip",
+   "t": 1797041816
+  },
+  "n73988a4cfa": {
+   "title_zh": "检测科学论文中未报告的随机数生成",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1797025253
   }
  }
 }
