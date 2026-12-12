@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797049354,
+ "updated": 1797049436,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1384,6 +1384,21 @@
    "intro_zh": "",
    "src": "mymemory",
    "t": 1797004635
+  },
+  "pecddba5766": {
+   "src": "pending",
+   "t": 1796652165,
+   "rt": 1797049436
+  },
+  "p091409cdb7": {
+   "src": "pending",
+   "t": 1796045496,
+   "rt": 1797049436
+  },
+  "p03d19f4cdf": {
+   "src": "pending",
+   "t": 1795443077,
+   "rt": 1797049436
   }
  }
 }
