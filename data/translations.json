@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797068216,
+ "updated": 1797069115,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1680,6 +1680,12 @@
   "nea6fcf44ba": {
    "src": "skip",
    "t": 1797066811
+  },
+  "n53aa57dc5e": {
+   "title_zh": "海地人逃离家乐福，批评政府打击帮派的努力",
+   "intro_zh": "海地人逃离家乐福，批评政府打击帮派的努力",
+   "src": "gtx",
+   "t": 1797067457
   }
  }
 }
