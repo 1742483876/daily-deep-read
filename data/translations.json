@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797076497,
+ "updated": 1797076982,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1816,6 +1816,22 @@
   "n3bb98699b0": {
    "src": "skip",
    "t": 1797073501
+  },
+  "ncf4360862a": {
+   "src": "skip",
+   "t": 1797076856
+  },
+  "n4630dcd461": {
+   "title_zh": "人工智能粉丝电影没有其低成本前辈的人类魅力",
+   "intro_zh": "今年大多数大型人工智能“电影”，比如《奥德修斯：陨落》，都只是对电影大片的苍白模仿。 They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.…",
+   "src": "gtx",
+   "t": 1797076800
+  },
+  "n6b0a36aac0": {
+   "title_zh": "加泰罗尼亚分离主义者普伊格蒙特在流亡九年后返回西班牙",
+   "intro_zh": "普伊格德蒙特于 2017 年为避免被捕而逃往比利时，在最高法院作出特赦决定后已返回比利时。",
+   "src": "gtx",
+   "t": 1797075651
   }
  }
 }
