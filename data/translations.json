@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797052468,
+ "updated": 1797053928,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n716cdea7bc": {
@@ -1418,6 +1418,24 @@
   "nc2f10ebae7": {
    "src": "skip",
    "t": 1797050931
+  },
+  "nc166730b1c": {
+   "title_zh": "密尔沃基清真寺袭击事件：我们对受害者的了解，疑似枪手",
+   "intro_zh": "19 岁的 Kaiden Fitterer 杀害了一名 21 岁的男子，据报道该男子是伊斯兰宣教中心的志愿者。",
+   "src": "gtx",
+   "t": 1797046885
+  },
+  "p9c7a5a0cab": {
+   "title_zh": "大都会 v5.0",
+   "intro_zh": "HN 207 分 · 44 条讨论",
+   "src": "gtx",
+   "t": 1797030641
+  },
+  "n4ae00d690e": {
+   "title_zh": "应该让更多人做的善事",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1797024204
   }
  }
 }
