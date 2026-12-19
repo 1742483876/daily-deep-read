@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797644299,
+ "updated": 1797644799,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n158d43620b": {
@@ -1330,6 +1330,40 @@
    "intro_zh": "它只普遍推出了大约 48 小时，但很快人们就发现 OpenAI 的新 GPT-6.3 Astra 最令人印象深刻的功能之一是它在 2D 和 3D 动画和建模方面的天赋。我会分享一些我的o",
    "src": "gtx",
    "t": 1797200211
+  },
+  "n7027739ad8": {
+   "src": "skip",
+   "t": 1797637590
+  },
+  "p33160e4101": {
+   "title_zh": "美国和中国的法学硕士如何相互促进",
+   "intro_zh": "现代法学硕士架构中的组件从何而来以及这些想法如何在研究实验室之间传播",
+   "src": "gtx",
+   "t": 1797078088
+  },
+  "p0c7802b2ae": {
+   "title_zh": "给机器学习新手的建议",
+   "intro_zh": "我受邀在 NeurIPS 2026 的机器学习新技术研讨会上发表演讲。",
+   "src": "gtx",
+   "t": 1796999390
+  },
+  "pd4f72137bf": {
+   "title_zh": "更新我们八月风险报告中的一致性和人工智能研发风险评估",
+   "intro_zh": "我们将发布 2026 年 8 月风险报告的两项更新，内容涉及错位和自动化人工智能研发带来的灾难性风险。",
+   "src": "gtx",
+   "t": 1796860800
+  },
+  "p7016ac872f": {
+   "title_zh": "dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库",
+   "intro_zh": "Alex Garcia 的 dbshare.town 是一个简洁的新平台，用于在 Bluesky 的 AT 协议分布式社交网络上共享 SQLite 数据库。 AT 协议主要用于社交媒体帖子、图像和视频，但底层的 PDS（Perso",
+   "src": "gtx",
+   "t": 1796788889
+  },
+  "pc7acab19b3": {
+   "title_zh": "用于通过 Cohere Transcribe 2 运行实时转录的 Web 应用程序",
+   "intro_zh": "Cohere 今天早上发布了他们新的 Transcribe 2 系列语音转文本模型 - 两种模型，一种全尺寸和一种“纳米”变体，均采用 Apache 2.0 许可证。我让 Claude Opus 5.5 帮助构建了一个用于练习模型的 Web 应用程序",
+   "src": "gtx",
+   "t": 1796680016
   }
  }
 }
