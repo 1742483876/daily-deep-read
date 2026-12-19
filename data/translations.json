@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797684808,
+ "updated": 1797685290,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n158d43620b": {
@@ -1946,6 +1946,18 @@
   "n022dce28a0": {
    "src": "skip",
    "t": 1797683733
+  },
+  "n79f2cbb157": {
+   "title_zh": "我们最喜爱的 2026 年安装程序功能",
+   "intro_zh": "大家好！欢迎来到Installer第156期，这里是您了解世界上最棒、最The Verge的事物的指南。（如果您是新来的，欢迎您，请保暖，您还可以在Installer主页上阅读所有旧版。）本周，我一直在阅读有关Mira Murati的文章……",
+   "src": "mymemory",
+   "t": 1797685200
+  },
+  "p4849a67d42": {
+   "title_zh": "循环 Transformer、DGX Spark 上的 Qwen4 以及开源权重差距",
+   "intro_zh": "2026 年 12 月 LLM 研究综述",
+   "src": "mymemory",
+   "t": 1797684690
   }
  }
 }
