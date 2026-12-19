@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797669815,
+ "updated": 1797669878,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n158d43620b": {
@@ -1762,6 +1762,18 @@
   "nf985e8959a": {
    "src": "skip",
    "t": 1797669681
+  },
+  "pceb1634e51": {
+   "title_zh": "42% 接受“拒绝全部”的网站仍然加载跟踪器",
+   "intro_zh": "HN 228 分 · 108 条讨论",
+   "src": "gtx",
+   "t": 1797657430
+  },
+  "p699afaeaac": {
+   "title_zh": "《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 的速度运行",
+   "intro_zh": "HN 206 分 · 107 条讨论",
+   "src": "gtx",
+   "t": 1797643904
   }
  }
 }
