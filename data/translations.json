@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797644799,
+ "updated": 1797645728,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n158d43620b": {
@@ -1364,6 +1364,30 @@
    "intro_zh": "Cohere 今天早上发布了他们新的 Transcribe 2 系列语音转文本模型 - 两种模型，一种全尺寸和一种“纳米”变体，均采用 Apache 2.0 许可证。我让 Claude Opus 5.5 帮助构建了一个用于练习模型的 Web 应用程序",
    "src": "gtx",
    "t": 1796680016
+  },
+  "ne8396500fc": {
+   "title_zh": "Blackstone Mortgage Trust 取消纽约市码头仓库债务的赎回权",
+   "intro_zh": "Blackstone Mortgage Trust Inc. 正在取消曼哈顿哈德逊广场附近一个重建项目的 2.44 亿美元贷款的赎回权，其中包括太平洋投资管理公司 (Pacific Investment Management Co.) 附属公司在内的一个所有权集团已投资约 20 亿美元。",
+   "src": "gtx",
+   "t": 1797644573
+  },
+  "nf74f5c0a81": {
+   "title_zh": "澳大利亚折扣店 Kmart 加入被黑品牌行列，指责 Yotpo",
+   "intro_zh": "澳大利亚最大的折扣零售商之一凯马特 (Kmart) 加入了因第三方服务提供商 Yotpo Ltd 遭受网络黑客攻击而丢失数据的一长串企业之列。",
+   "src": "gtx",
+   "t": 1797643508
+  },
+  "n0f2f6702ce": {
+   "title_zh": "特斯拉在加州DMV关于自动驾驶仪营销的斗争中举步维艰",
+   "intro_zh": "特斯拉公司在试图推翻加州机动车辆管理局的调查结果时遭遇挫折，该调查结果显示，该公司在其车辆的自动驾驶功能方面误导消费者，违反了州法律。",
+   "src": "gtx",
+   "t": 1797642783
+  },
+  "p1abea68a9d": {
+   "title_zh": "扩大对人工智能研究的保障",
+   "intro_zh": "我们的负责扩展官 Sam McCandlish 解释了为什么 Anthropic 将阻止我们下一个 Opus 模型的预训练研究，并减缓 Claude 在 LLM 研究和开发方面的进步速度。",
+   "src": "gtx",
+   "t": 1797552000
   }
  }
 }
