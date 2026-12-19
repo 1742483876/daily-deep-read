@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797687183,
+ "updated": 1797687640,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n158d43620b": {
@@ -2004,6 +2004,22 @@
   "nfb512e81ed": {
    "src": "skip",
    "t": 1797686485
+  },
+  "nd11431c743": {
+   "src": "skip",
+   "t": 1797687211
+  },
+  "n20443460dc": {
+   "title_zh": "Luigi Mangione 被判处 35 年监禁",
+   "intro_zh": "彭博新闻高级记者迈尔斯·米勒 (Miles Miller) 本周末加入彭博社，讨论 Luigi Mangione 被判超过 35 年的联邦监禁、联合医疗保健首席执行官布莱恩·汤普森 (Brian Thompson) 家人的情感证词以及即将到来的州谋杀案审判。说话…",
+   "src": "gtx",
+   "t": 1797686933
+  },
+  "n9244e6e5b5": {
+   "title_zh": "Gitlab.com 现在支持后量子 SSH 密钥",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1797651147
   }
  }
 }
