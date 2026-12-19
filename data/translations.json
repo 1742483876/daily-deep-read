@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797652219,
+ "updated": 1797653625,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n158d43620b": {
@@ -1450,6 +1450,26 @@
   "nc5efa124e6": {
    "src": "skip",
    "t": 1797650164
+  },
+  "nb697fbf0aa": {
+   "title_zh": "真主党支持者向政府总部发射烟花",
+   "intro_zh": "真主党支持者向政府总部发射烟花",
+   "src": "gtx",
+   "t": 1797653175
+  },
+  "n5ab52a0c23": {
+   "title_zh": "First Brands 的受托人反对 Weil 1.65 亿美元的案件费用",
+   "intro_zh": "First Brands Group 的第七章受托人反对 Weil, Gotshal & Manges 律师事务所在这家已倒闭的汽车零部件供应商的破产案中寻求其 1.65 亿美元的费用和支出。",
+   "src": "gtx",
+   "t": 1797651946
+  },
+  "n23cd2826b6": {
+   "src": "skip",
+   "t": 1797651204
+  },
+  "n5e017d7dd0": {
+   "src": "skip",
+   "t": 1797649823
   }
  }
 }
