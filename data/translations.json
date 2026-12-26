@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798299185,
+ "updated": 1798299624,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -1702,6 +1702,12 @@
   "nea1b36688c": {
    "src": "skip",
    "t": 1798298018
+  },
+  "n23e74189cc": {
+   "title_zh": "显示 HN：家庭助理触摸屏 – esphome / lvgl",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1798280778
   }
  }
 }
