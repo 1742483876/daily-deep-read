@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798264221,
+ "updated": 1798265096,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -1250,6 +1250,18 @@
    "intro_zh": "经过多年的等待，新的哈利波特电视剧的前两集终于来了。",
    "src": "gtx",
    "t": 1798220562
+  },
+  "n1b62f6e8f1": {
+   "title_zh": "人工智能对迈阿密中央银行和瑞银集团发起攻击？一家银行的 10 个疯狂预测……",
+   "intro_zh": "Syz Group 的 2027 年 10 种市场情景包括央行网络攻击、瑞银集团迁往迈阿密以及减肥药削减包装食品需求",
+   "src": "gtx",
+   "t": 1798264801
+  },
+  "n13acd559f7": {
+   "title_zh": "Daedlock/hyperbox：超快速电子邮件客户端。 Linux、macOS 和 Windows",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1798230419
   }
  }
 }
