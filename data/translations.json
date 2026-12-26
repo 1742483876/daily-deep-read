@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798293822,
+ "updated": 1798294260,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -1624,6 +1624,18 @@
    "intro_zh": "虽然有人认为这是传统的一部分，但也有人认为，支付彩礼会让女性感到自己被占有。",
    "src": "mymemory",
    "t": 1798243340
+  },
+  "nf47a72cda1": {
+   "title_zh": "替我拿主意！我们应该带着两个年幼的孩子离开纽约，去乡村生活吗……",
+   "intro_zh": "决策教练Nell McShane Wulfhart在CNBC Make It“为我做决定！”专栏的第一期中，对读者的这个问题发表了看法。",
+   "src": "mymemory",
+   "t": 1798293961
+  },
+  "n92fb2a3f87": {
+   "title_zh": "南非健身网红Sbahle Mpisane被刺身亡",
+   "intro_zh": "南非健身网红Sbahle Mpisane在社交媒体上被称为“FitnessBunnie”，她被发现遭人刺死。",
+   "src": "mymemory",
+   "t": 1798292542
   }
  }
 }
