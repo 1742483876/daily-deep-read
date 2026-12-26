@@ -1,12 +1,13 @@
 {
  "version": 1,
- "updated": 1798252077,
+ "updated": 1798252512,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
-   "src": "pending",
-   "t": 1798244929,
-   "rt": 1798251041
+   "title_zh": "伊拉克基督徒在“伊斯兰国”十年后于卡拉科什庆祝圣诞节",
+   "intro_zh": "基督徒聚集在伊拉克卡拉科什参加圣诞夜弥撒并点燃圣诞火焰。",
+   "src": "mymemory",
+   "t": 1798244929
   },
   "nf4b5496134": {
    "src": "pending",
