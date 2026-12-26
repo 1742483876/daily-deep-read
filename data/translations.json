@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798290271,
+ "updated": 1798291144,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -1588,6 +1588,10 @@
    "intro_zh": "月亮的事由谁决定？",
    "src": "gtx",
    "t": 1796652165
+  },
+  "n83bca3c866": {
+   "src": "skip",
+   "t": 1798290057
   }
  }
 }
