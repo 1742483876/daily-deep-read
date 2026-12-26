@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798261971,
+ "updated": 1798262413,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -1120,6 +1120,18 @@
   "n518699b687": {
    "src": "skip",
    "t": 1798122311
+  },
+  "nc767112eab": {
+   "title_zh": "一个纪元的终结",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1798234197
+  },
+  "n5c1c26bff6": {
+   "title_zh": "宇航员在平安夜进行太空行走，以维修国际空间站",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1798223539
   }
  }
 }
