@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798294260,
+ "updated": 1798295579,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -1636,6 +1636,12 @@
    "intro_zh": "南非健身网红Sbahle Mpisane在社交媒体上被称为“FitnessBunnie”，她被发现遭人刺死。",
    "src": "mymemory",
    "t": 1798292542
+  },
+  "n478ca940b4": {
+   "title_zh": "Konecta 与贷方达成削减 11 亿欧元债务并筹集资金的协议",
+   "intro_zh": "根据周六的一份声明，私募股权公司 ICG 已同意将外包公司 Konecta 的控制权移交给其创始人及其贷方，这笔交易将削减该公司的所有高级贷款并注入资金。",
+   "src": "gtx",
+   "t": 1798287426
   }
  }
 }
