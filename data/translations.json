@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798262413,
+ "updated": 1798263284,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -1132,6 +1132,20 @@
    "intro_zh": "",
    "src": "mymemory",
    "t": 1798223539
+  },
+  "n95f4b5ef79": {
+   "src": "skip",
+   "t": 1798262198
+  },
+  "n15627e4448": {
+   "src": "skip",
+   "t": 1798261304
+  },
+  "n00ef49ed5a": {
+   "title_zh": "大语言模型中的“邪恶吸引子”状态",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1798240627
   }
  }
 }
