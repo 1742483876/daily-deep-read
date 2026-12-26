@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798252028,
+ "updated": 1798252077,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -837,12 +837,6 @@
   "p20a45db9ba": {
    "src": "skip",
    "t": 1797966000
-  },
-  "pecddba5766": {
-   "title_zh": "导入AI 484：半自主AI研究；谷歌的细胞法学硕士；和一封写给人工智能的情书",
-   "intro_zh": "月亮的事由谁决定？",
-   "src": "gtx",
-   "t": 1796652165
   },
   "n5b832f6ac6": {
    "src": "skip",
