@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798267781,
+ "updated": 1798268707,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -1308,6 +1308,11 @@
    "intro_zh": "分析人士表示，黎巴嫩的政治制度可能再次进入过渡期。",
    "src": "mymemory",
    "t": 1798265351
+  },
+  "pbbf5ea3815": {
+   "src": "pending",
+   "t": 1798046028,
+   "rt": 1798268707
   }
  }
 }
