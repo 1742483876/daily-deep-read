@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798260597,
+ "updated": 1798261074,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -884,59 +884,70 @@
    "t": 1797893608
   },
   "p7d88de92a2": {
-   "src": "pending",
-   "t": 1797876759,
-   "rt": 1798259702
+   "title_zh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 的速度最高可提升 4.5 倍",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1797876759
   },
   "p0c400399be": {
-   "src": "pending",
-   "t": 1797872929,
-   "rt": 1798259702
+   "title_zh": "从提示到行动：在 Isaac Sim 和 Jetson Orin Nano 中对 Microduck 进行自主控制",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1797872929
   },
   "p088e362944": {
-   "src": "pending",
-   "t": 1797811200,
-   "rt": 1798259702
+   "title_zh": "更新Claude的章程",
+   "intro_zh": "我们更新了Claude的宪章，其中描述了我们在训练Claude时所期望的性格和行为。",
+   "src": "mymemory",
+   "t": 1797811200
   },
   "paeed1f1b8b": {
-   "src": "pending",
-   "t": 1797811200,
-   "rt": 1798259702
+   "title_zh": "对人工智能自我改进实施限速试点",
+   "intro_zh": "我们从将一个全新前沿模型排除在能力研究之外 14 天中学到了什么。",
+   "src": "mymemory",
+   "t": 1797811200
   },
   "pfef55a4852": {
-   "src": "pending",
-   "t": 1797690283,
-   "rt": 1798259702
+   "title_zh": "Anthropic 对开放科学的限制将迅速增加人工智能的风险",
+   "intro_zh": "亲爱的Anthropic：知识掌握在你们手中并不比掌握在我们手中更安全。安全是一个您无法独自解决的问题。",
+   "src": "mymemory",
+   "t": 1797690283
   },
   "p4849a67d42": {
-   "src": "pending",
-   "t": 1797684690,
-   "rt": 1798259702
+   "title_zh": "循环 Transformer、DGX Spark 上的 Qwen4 以及开源权重差距",
+   "intro_zh": "2026 年 12 月 LLM 研究综述",
+   "src": "mymemory",
+   "t": 1797684690
   },
   "pbd02d047a2": {
-   "src": "pending",
-   "t": 1797552000,
-   "rt": 1798259702
+   "title_zh": "最出色的 Qwen4 适配器：一个 LoRA 适配器即可实现各个推理级别的⾼效智能体编码",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1797552000
   },
   "p342ef40416": {
-   "src": "pending",
-   "t": 1797336171,
-   "rt": 1798259702
+   "title_zh": "您可以将 Hugging Face 下载量视为衡量成功的指标吗？",
+   "intro_zh": "+ 2026 年本地模型采用率将持续加速。",
+   "src": "mymemory",
+   "t": 1797336171
   },
   "pec9f8e84a6": {
-   "src": "pending",
-   "t": 1797255963,
-   "rt": 1798259702
+   "title_zh": "最新开源成果（#26）：全新DeepSeek今日上线！，Thinking Machines位居榜首，最终在开放模型监管不确定性中推出了Qwen 4",
+   "intro_zh": "随着Kimi K3.1 Pro、Inkling-Small和Amazon Ergo的发布，（美国）前沿也在不断推进。",
+   "src": "mymemory",
+   "t": 1797255963
   },
   "pf2e3739dbf": {
-   "src": "pending",
-   "t": 1797200211,
-   "rt": 1798259702
+   "title_zh": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现出色",
+   "intro_zh": "虽然正式上线才大约48小时，但OpenAI全新GPT-6.3 Astra最令人印象深刻的能力之一——其在2D和3D动画及建模方面的天赋——已迅速显现出来。我将分享一些我的……",
+   "src": "mymemory",
+   "t": 1797200211
   },
   "p7016ac872f": {
-   "src": "pending",
-   "t": 1796788889,
-   "rt": 1798259702
+   "title_zh": "dbshare.town通过AT协议和Bluesky发布SQLite数据库",
+   "intro_zh": "Alex Garcia开发的dbshare.town是一个简洁的新平台，用于在Bluesky的AT协议分布式社交网络上共享SQLite数据库。AT协议主要用于社交媒体帖子、图片和视频，但其底层PDS（个人数据服务）",
+   "src": "mymemory",
+   "t": 1796788889
   },
   "n142f263ae4": {
    "src": "skip",
