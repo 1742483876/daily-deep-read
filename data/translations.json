@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798296964,
+ "updated": 1798297400,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "n748a947e1c": {
@@ -1670,6 +1670,12 @@
   "ne457a35b00": {
    "src": "skip",
    "t": 1798292983
+  },
+  "n5d13cb6997": {
+   "title_zh": "Disrupt Startup Battle 中的 18 家顶级农业、食品、能源和清洁技术初创公司......",
+   "intro_zh": "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。以下是食品/农业科技和清洁能源领域的最佳初创公司。",
+   "src": "gtx",
+   "t": 1798297200
   }
  }
 }
