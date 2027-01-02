@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798908860,
+ "updated": 1798909313,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3324,6 +3324,10 @@
    "intro_zh": "HN 208 分 · 60 条讨论",
    "src": "gtx",
    "t": 1798877753
+  },
+  "n08a0b52399": {
+   "src": "skip",
+   "t": 1798908695
   }
  }
 }
