@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798908817,
+ "updated": 1798908860,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3308,6 +3308,22 @@
   "n1ecd080e17": {
    "src": "skip",
    "t": 1798904657
+  },
+  "n23c4448765": {
+   "src": "skip",
+   "t": 1798907294
+  },
+  "pb91844f929": {
+   "title_zh": "CoMaps 发布 2026.12.27 – 室内地图",
+   "intro_zh": "HN 207 分 · 54 条讨论",
+   "src": "gtx",
+   "t": 1798896584
+  },
+  "p0a47978ebb": {
+   "title_zh": "Maple Mono 8：具有可变粗细的开源圆形等宽字体",
+   "intro_zh": "HN 208 分 · 60 条讨论",
+   "src": "gtx",
+   "t": 1798877753
   }
  }
 }
