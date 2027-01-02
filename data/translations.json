@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798915609,
+ "updated": 1798916042,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3448,6 +3448,18 @@
    "intro_zh": "",
    "src": "mymemory",
    "t": 1797451418
+  },
+  "n41c868bb9e": {
+   "title_zh": "Xbox首席执行官表示，2027年将是“游戏推动超智能发展”的一年",
+   "intro_zh": "Asha Sharma仍然看好人工智能。",
+   "src": "mymemory",
+   "t": 1798916005
+  },
+  "nc7ddc74b68": {
+   "title_zh": "我对 2027 年股市的误判",
+   "intro_zh": "请允许我自我鞭挞一番，回顾一下是什么促使我在现在看来并不适宜的时机投入资金。",
+   "src": "mymemory",
+   "t": 1798915778
   }
  }
 }
