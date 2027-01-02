@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798875249,
+ "updated": 1798876168,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2708,12 +2708,6 @@
   "n3b4e6018f8": {
    "src": "skip",
    "t": 1798872913
-  },
-  "p078ad3d70f": {
-   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1，拓展自然对话的边界",
-   "intro_zh": "",
-   "src": "mymemory",
-   "t": 1797451418
   },
   "n05775bb3b4": {
    "src": "skip",
