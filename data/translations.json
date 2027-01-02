@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798898169,
+ "updated": 1798898604,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3058,6 +3058,12 @@
   "nb84a046eeb": {
    "src": "skip",
    "t": 1798896795
+  },
+  "nc34b0d7ff9": {
+   "title_zh": "伯克希尔将于 2026 年以四年来最大涨幅击败标准普尔 500 指数",
+   "intro_zh": "在格雷格·阿贝尔 (Greg Abel) 担任首席执行官的第一年，伯克希尔哈撒韦公司 (Berkshire Hathaway) 的 A 类股票（含股息）跑赢标准普尔 500 指数 9.1 个百分点。",
+   "src": "gtx",
+   "t": 1798896252
   }
  }
 }
