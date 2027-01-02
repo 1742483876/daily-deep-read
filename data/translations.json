@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798884207,
+ "updated": 1798884250,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2850,6 +2850,26 @@
   "nba190e8779": {
    "src": "skip",
    "t": 1798884024
+  },
+  "nc35c5cd7c6": {
+   "title_zh": "为什么首尔的一些夜店不让 29 岁以上的人进入",
+   "intro_zh": "首尔俱乐部的非正式限制将千禧一代拒之门外，迎合了 Z 世代的狂欢者。它们反映了中产阶级化和韩国的社会规范。",
+   "src": "gtx",
+   "t": 1798884020
+  },
+  "nb8c78ae6f1": {
+   "src": "skip",
+   "t": 1798884018
+  },
+  "nee64350936": {
+   "src": "skip",
+   "t": 1798712825
+  },
+  "p078ad3d70f": {
+   "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1797451418
   }
  }
 }
