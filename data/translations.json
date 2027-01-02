@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798867513,
+ "updated": 1798868055,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2594,6 +2594,18 @@
   "n3da7d6c4f1": {
    "src": "skip",
    "t": 1798862004
+  },
+  "pad9d8b3489": {
+   "title_zh": "我对 2027 年的人工智能预测",
+   "intro_zh": "新年快乐！",
+   "src": "gtx",
+   "t": 1798866777
+  },
+  "p9b210abefe": {
+   "title_zh": "Show HN：OoOpsie – 无序管道模拟器和交互式浏览器",
+   "intro_zh": "HN 204 分 · 99 条讨论",
+   "src": "gtx",
+   "t": 1798810159
   }
  }
 }
