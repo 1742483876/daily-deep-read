@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798873468,
+ "updated": 1798874375,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2684,6 +2684,16 @@
    "intro_zh": "HN 201 分 · 32 条讨论",
    "src": "mymemory",
    "t": 1798836843
+  },
+  "n7321f7d221": {
+   "src": "skip",
+   "t": 1798873801
+  },
+  "n70f121fba7": {
+   "title_zh": "问HN：您在2026年推出了哪些鲜为人知的好产品？",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1798798106
   }
  }
 }
