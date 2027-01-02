@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798874375,
+ "updated": 1798874811,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2694,6 +2694,26 @@
    "intro_zh": "",
    "src": "mymemory",
    "t": 1798798106
+  },
+  "n171ee6e497": {
+   "title_zh": "文班亚马大放异彩，马刺队豪取八连胜，勒布朗创下 NBA 历史纪录",
+   "intro_zh": "文班亚马砍下24分，马刺队大胜奇才队；湖人队战胜雄鹿队，勒布朗打破了自己的联盟纪录。",
+   "src": "mymemory",
+   "t": 1798874027
+  },
+  "n181eafc756": {
+   "src": "skip",
+   "t": 1798873206
+  },
+  "n3b4e6018f8": {
+   "src": "skip",
+   "t": 1798872913
+  },
+  "p078ad3d70f": {
+   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1，拓展自然对话的边界",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1797451418
   }
  }
 }
