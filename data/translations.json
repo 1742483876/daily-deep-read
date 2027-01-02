@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798899042,
+ "updated": 1798899480,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3080,6 +3080,20 @@
    "intro_zh": "HN 202 分 · 93 条讨论",
    "src": "gtx",
    "t": 1798656950
+  },
+  "n20d987b5cf": {
+   "src": "skip",
+   "t": 1798898591
+  },
+  "n61c83e8fe2": {
+   "src": "skip",
+   "t": 1798898479
+  },
+  "n0a47978ebb": {
+   "title_zh": "Maple Mono 8：具有可变粗细的开源圆形等宽字体",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1798877753
   }
  }
 }
