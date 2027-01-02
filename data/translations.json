@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798873419,
+ "updated": 1798873468,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2499,12 +2499,6 @@
    "src": "mymemory",
    "t": 1798857753
   },
-  "p078ad3d70f": {
-   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的疆界",
-   "intro_zh": "",
-   "src": "mymemory",
-   "t": 1797451418
-  },
   "nb358ec61b7": {
    "src": "skip",
    "t": 1798862830
@@ -2684,6 +2678,12 @@
   "n94cbe5ba2b": {
    "src": "skip",
    "t": 1798872792
+  },
+  "p4a7648751a": {
+   "title_zh": "仅用 18 KiB 的 C 代码即可在没有 AI 的情况下检测语音",
+   "intro_zh": "HN 201 分 · 32 条讨论",
+   "src": "mymemory",
+   "t": 1798836843
   }
  }
 }
