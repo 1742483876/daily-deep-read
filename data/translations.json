@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798870289,
+ "updated": 1798870726,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2648,6 +2648,16 @@
    "intro_zh": "",
    "src": "gtx",
    "t": 1798852487
+  },
+  "nfa3b1b4d8a": {
+   "src": "skip",
+   "t": 1798869679
+  },
+  "n8e73fa41c8": {
+   "title_zh": "Mamelodi Sundowns 队球员 Arthur Sales 在训练场受伤后去世，年仅 24 岁",
+   "intro_zh": "塞尔斯最后一次代表日落队出场是在上个月卡塔尔洲际杯上，球队0-2输给巴黎圣日耳曼队。",
+   "src": "gtx",
+   "t": 1798869573
   }
  }
 }
