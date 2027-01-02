@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798904885,
+ "updated": 1798905323,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3234,6 +3234,16 @@
   "n0a53455e5d": {
    "src": "skip",
    "t": 1798903879
+  },
+  "n0e52adc6fb": {
+   "src": "skip",
+   "t": 1798903503
+  },
+  "n7027a59d6a": {
+   "title_zh": "Ajax 是来自 pewdiepie 的经过微调的 Qwen 3.5 9B",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1798891096
   }
  }
 }
