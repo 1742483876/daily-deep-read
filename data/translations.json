@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798887825,
+ "updated": 1798888263,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2920,6 +2920,16 @@
    "intro_zh": "气候变化颠覆了天气模式，给本已面临劳动力短缺和产量萎缩的茶叶生产商雪上加霜。",
    "src": "gtx",
    "t": 1798884039
+  },
+  "n981b449f0f": {
+   "src": "skip",
+   "t": 1798886637
+  },
+  "p078ad3d70f": {
+   "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1797451418
   }
  }
 }
