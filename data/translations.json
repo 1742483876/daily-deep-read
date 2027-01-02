@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798913799,
+ "updated": 1798914292,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3391,12 +3391,6 @@
    "src": "mymemory",
    "t": 1798904555
   },
-  "p078ad3d70f": {
-   "title_zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的边界",
-   "intro_zh": "",
-   "src": "mymemory",
-   "t": 1797451418
-  },
   "n9bcb6ac1f5": {
    "src": "skip",
    "t": 1798911806
@@ -3442,6 +3436,12 @@
    "intro_zh": "在新家度过的第一个完整年份里，Nicoletta Richardson 累计接待了 30 多次房客。她分享了自己在培养真正归属感方面学到的经验。",
    "src": "mymemory",
    "t": 1798909201
+  },
+  "p0fa98f01f7": {
+   "title_zh": "人工智能似乎并没有提高生产力",
+   "intro_zh": "HN 209 分 · 282 条讨论",
+   "src": "mymemory",
+   "t": 1798907562
   }
  }
 }
