@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798913362,
+ "updated": 1798913799,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3426,6 +3426,22 @@
   "ncf92ddca29": {
    "src": "skip",
    "t": 1798912142
+  },
+  "n03ebefda1b": {
+   "title_zh": "对 Anthropic 和隐私来说是糟糕的一周",
+   "intro_zh": "糟糕。",
+   "src": "mymemory",
+   "t": 1798913550
+  },
+  "nf74c773e31": {
+   "src": "skip",
+   "t": 1798913107
+  },
+  "n6ff999f17a": {
+   "title_zh": "在我成为房东的第一个整年中，我接待了超过 30 次住宿。这让我学到了……",
+   "intro_zh": "在新家度过的第一个完整年份里，Nicoletta Richardson 累计接待了 30 多次房客。她分享了自己在培养真正归属感方面学到的经验。",
+   "src": "mymemory",
+   "t": 1798909201
   }
  }
 }
