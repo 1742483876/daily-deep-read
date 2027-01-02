@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798878866,
+ "updated": 1798879310,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2762,6 +2762,10 @@
    "intro_zh": "白俄罗斯的世界排名第三的萨巴伦卡正准备在WTA 500布里斯班国际赛上卫冕。",
    "src": "mymemory",
    "t": 1798877000
+  },
+  "ne36175b49d": {
+   "src": "skip",
+   "t": 1798878916
   }
  }
 }
