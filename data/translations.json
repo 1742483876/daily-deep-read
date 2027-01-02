@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798886453,
+ "updated": 1798887391,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2902,6 +2902,12 @@
   "nd1c363aa98": {
    "src": "skip",
    "t": 1798884045
+  },
+  "ndd6a626d59": {
+   "title_zh": "Grok TOU 主张不可撤销的使用、复制和重新分发您的作品的权利",
+   "intro_zh": "",
+   "src": "gtx",
+   "t": 1798839854
   }
  }
 }
