@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798897256,
+ "updated": 1798897734,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -2988,12 +2988,6 @@
   "n35ce2d9410": {
    "src": "skip",
    "t": 1798892103
-  },
-  "p078ad3d70f": {
-   "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
-   "intro_zh": "",
-   "src": "gtx",
-   "t": 1797451418
   },
   "nbb0f9b8640": {
    "title_zh": "拉斐尔·贝尼特斯任命面临降级威胁的伊普斯维奇镇的新主帅",
