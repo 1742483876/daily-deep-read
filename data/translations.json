@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798909313,
+ "updated": 1798909748,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3328,6 +3328,16 @@
   "n08a0b52399": {
    "src": "skip",
    "t": 1798908695
+  },
+  "nbe156d729d": {
+   "src": "skip",
+   "t": 1798908431
+  },
+  "nceace1b87d": {
+   "title_zh": "法国希望加强身份核验。其身份证件签发机构刚刚再次遭到黑客攻击。",
+   "intro_zh": "",
+   "src": "mymemory",
+   "t": 1798904555
   }
  }
 }
