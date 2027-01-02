@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798902179,
+ "updated": 1798902619,
  "note": "英文新闻中文译文。key = news.json 的 id（URL 的 md5，稳定）；src=manual 为人工精翻，自动翻译不会覆盖。",
  "items": {
   "ndca191616e": {
@@ -3164,6 +3164,20 @@
   "nc4c091a63e": {
    "src": "skip",
    "t": 1798901020
+  },
+  "nffaddb3f46": {
+   "title_zh": "印度失物侦探的离奇案件",
+   "intro_zh": "对于 Rakesh Sharma 来说，退休并没有抑制他归还 2,000 件被遗忘的物品的痴迷。",
+   "src": "gtx",
+   "t": 1798901365
+  },
+  "naad3142a66": {
+   "src": "skip",
+   "t": 1798901299
+  },
+  "nf5e31f7670": {
+   "src": "skip",
+   "t": 1798901291
   }
  }
 }
